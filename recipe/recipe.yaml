@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.21.1"
+  version: "0.21.2"
 
 package:
   name: sos-bash
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sos-bash/sos_bash-${{ version }}.tar.gz
-  sha256: c8fe4680e1ca33c22b54888506833581884a0aa211977c12375fff16c77c1ca0
+  sha256: 387b96d214ac9ea1d21f71934d196c6e71a286a5bcc318cfabda02bf4e57adf5
 
 build:
   number: 0
